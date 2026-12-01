@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0d14"/>
+      <stop offset="100%" stop-color="#1e1022"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" rx="16" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1152" height="192" rx="12" fill="none" stroke="#2a344d" stroke-width="1.5"/>
+  <circle cx="910" cy="120" r="14" fill="#38bdf8"/>
+  <circle cx="1010" cy="75" r="16" fill="#ec4899"/>
+  <circle cx="1010" cy="165" r="16" fill="#ec4899"/>
+  <circle cx="1105" cy="120" r="18" fill="#22c55e"/>
+  <line x1="924" y1="115" x2="994" y2="80" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="924" y1="125" x2="994" y2="160" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="1026" y1="80" x2="1088" y2="114" stroke="#ec4899" stroke-width="2"/>
+  <line x1="1026" y1="160" x2="1088" y2="126" stroke="#ec4899" stroke-width="2"/>
+  <text x="64" y="96" font-family="Inter, Segoe UI, sans-serif" font-size="44" font-weight="800" fill="#e8eef9">TensorLite</text>
+  <rect x="64" y="112" width="190" height="4" rx="2" fill="url(#accent)"/>
+  <text x="64" y="148" font-family="Inter, Segoe UI, sans-serif" font-size="20" fill="#94a3b8">From-Scratch NumPy Deep Learning Framework · Autograd · im2col Conv2d · BatchNorm</text>
+  <text x="64" y="182" font-family="JetBrains Mono, monospace" font-size="14" fill="#ec4899">Zero PyTorch/TF Core · Finite-Diff Gradcheck · PyTorch Parity Verified</text>
+</svg>
