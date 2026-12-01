@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tensorlite"
+version = "0.1.0"
+description = "Lightweight deep learning framework built from scratch in NumPy with autograd, Conv2d, BatchNorm, optimizers, gradcheck, and interactive playground."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Pochampally Saketh"}]
+dependencies = [
+    "numpy>=1.26.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic>=2.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "torch>=2.2.0",
+    "ruff>=0.6.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["tensorlite*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
